@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>i Dolphin Online — "Tech Doctor" Commercial Storyboard & Audio Deck</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            cyan: {
+              400: '#22d3ee',
+              500: '#06b6d4',
+              600: '#0891b2',
+            },
+            dark: {
+              800: '#0f172a',
+              900: '#090d16',
+              950: '#05070c',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap');
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #05070c;
+      color: #f1f5f9;
+    }
+    .urdu-text {
+      font-family: 'Noto Nastaliq Urdu', serif;
+      direction: rtl;
+      line-height: 2.2;
+    }
+    .glow-cyan {
+      box-shadow: 0 0 35px -5px rgba(34, 211, 238, 0.25);
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: #0f172a;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #334155;
+      border-radius: 3px;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-cyan-500 selection:text-black">
+
+  <!-- Navigation Bar -->
+  <header class="sticky top-0 z-50 bg-dark-900/90 backdrop-blur-md border-b border-slate-800 px-6 py-4">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-center space-x-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-cyan-400 to-blue-600 flex items-center justify-center font-bold text-black text-xl shadow-lg shadow-cyan-500/20">
+          🐬
+        </div>
+        <div>
+          <h1 class="text-lg font-extrabold tracking-tight bg-gradient-to-r from-white via-slate-200 to-cyan-400 bg-clip-text text-transparent">
+            i Dolphin Online
+          </h1>
+          <p class="text-xs text-cyan-400 font-medium tracking-wide uppercase">"Tech Doctor" Commercial Storyboard & Audio Deck</p>
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="flex items-center space-x-3">
+        <button onclick="openPlayerModal()" class="flex items-center space-x-2 bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-black font-semibold px-5 py-2.5 rounded-xl shadow-lg shadow-cyan-500/20 transition-all duration-200 transform hover:-translate-y-0.5">
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+          <span>Play Storyboard Preview</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Navigation Tabs -->
+    <div class="max-w-7xl mx-auto mt-4 flex space-x-2 overflow-x-auto pb-1 border-t border-slate-800/80 pt-3">
+      <button onclick="switchTab('storyboard')" id="tab-storyboard" class="tab-btn px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-200 bg-cyan-500/10 text-cyan-400 border border-cyan-500/30">
+        🎬 Interactive Storyboard
+      </button>
+      <button onclick="switchTab('script')" id="tab-script" class="tab-btn px-4 py-2 rounded-lg text-sm font-medium text-slate-400 hover:text-white hover:bg-slate-800/60 transition-all duration-200">
+        📜 Full Script Table
+      </button>
+      <button onclick="switchTab('directing')" id="tab-directing" class="tab-btn px-4 py-2 rounded-lg text-sm font-medium text-slate-400 hover:text-white hover:bg-slate-800/60 transition-all duration-200">
+        🎨 Directing & Styling Guide
+      </button>
+      <button onclick="switchTab('graphics')" id="tab-graphics" class="tab-btn px-4 py-2 rounded-lg text-sm font-medium text-slate-400 hover:text-white hover:bg-slate-800/60 transition-all duration-200">
+        🖥️ Lower-Thirds & Graphics
+      </button>
+      <button onclick="switchTab('marketing')" id="tab-marketing" class="tab-btn px-4 py-2 rounded-lg text-sm font-medium text-slate-400 hover:text-white hover:bg-slate-800/60 transition-all duration-200">
+        📱 Social Media Pack
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-6 py-8">
+
+    <!-- TAB 1: STORYBOARD -->
+    <div id="content-storyboard" class="tab-content space-y-10">
+      
+      <!-- Campaign Hero Banner -->
+      <div class="relative overflow-hidden rounded-2xl bg-gradient-to-r from-slate-900 via-slate-900/90 to-blue-950/40 border border-slate-800 p-6 md:p-8">
+        <div class="absolute -right-20 -bottom-20 w-80 h-80 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="max-w-3xl space-y-3 relative z-10">
+          <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-cyan-500/10 text-cyan-400 border border-cyan-500/30">
+            30–45 SECOND COMMERCIAL • ROMAN URDU / URDU
+          </span>
+          <h2 class="text-2xl md:text-3xl font-extrabold text-white tracking-tight">
+            "Quality se samjhota bilkul nahi! Order karein sirf i Dolphin Online se."
+          </h2>
+          <p class="text-slate-400 text-sm md:text-base leading-relaxed">
+            Explore the scene-by-scene storyboard below. Each scene includes AI-synthesized Roman Urdu voiceover narration, visual imagery, dialogue in 3 formats, and audio & VFX direction.
+          </p>
+        </div>
+      </div>
+
+      <!-- Storyboard Grid -->
+      <div class="grid grid-cols-1 gap-12">
+
+        <!-- SCENE 1 -->
+        <div class="group bg-slate-900/60 border border-slate-800 rounded-2xl overflow-hidden hover:border-slate-700 transition-all duration-300">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-0">
+            <!-- Image Column -->
+            <div class="lg:col-span-5 relative bg-black flex items-center justify-center overflow-hidden border-b lg:border-b-0 lg:border-r border-slate-800">
+              <img src="media/scene1_hook.jpg" alt="Scene 1 Hook" class="w-full h-72 lg:h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute top-4 left-4 bg-red-600/90 text-white text-xs font-bold px-3 py-1.5 rounded-lg shadow-lg uppercase tracking-wider backdrop-blur-sm">
+                Scene 1: Hook (0:00 - 0:08)
+              </div>
+              <div class="absolute bottom-4 left-4 right-4 bg-dark-950/80 backdrop-blur-md px-3 py-2 rounded-lg border border-slate-800/80 text-xs text-slate-300">
+                <span class="text-cyan-400 font-semibold">Visual:</span> Tech Doctor holding a burnt charging cable in front of red alert error screens.
+              </div>
+            </div>
+            <!-- Details Column -->
+            <div class="lg:col-span-7 p-6 md:p-8 flex flex-col justify-between space-y-6">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <h3 class="text-xl font-bold text-white flex items-center gap-2">
+                    <span>1. Problem Hook & Diagnosis</span>
+                  </h3>
+                  <span class="text-xs font-semibold px-2.5 py-1 rounded bg-red-500/10 text-red-400 border border-red-500/20">
+                    Duration: 8s
+                  </span>
+                </div>
+
+                <!-- Dialogue box -->
+                <div class="bg-slate-950/80 rounded-xl p-4 border border-slate-800/80 space-y-3">
+                  <div>
+                    <div class="text-xs uppercase tracking-wider font-semibold text-cyan-400 mb-1">Roman Urdu Dialogue:</div>
+                    <p class="text-slate-100 font-medium text-base italic leading-relaxed">
+                      "Aksar hum yeh sochtay hain ke hamari expensive devices achanak slow kyun ho jati hain ya bar bar kharab kyun hoti hain? Asli waja pata hai kya hai? Woh local aur substandard accessories jo aap apni devices ke sath use kar rahe hain!"
+                    </p>
+                  </div>
+                  <div class="border-t border-slate-900 pt-3">
+                    <div class="text-xs uppercase tracking-wider font-semibold text-slate-500 mb-1">Urdu Script:</div>
+                    <p class="urdu-text text-lg text-slate-200">
+                      اکثر ہم یہ سوچتے ہیں کہ ہماری مہنگی ڈیوائسز اچانک سلو کیوں ہو جاتی ہیں یا بار بار خراب کیوں ہوتی ہیں؟ اصلی وجہ پتہ ہے کیا ہے؟ وہ لوکل اور سب سٹینڈرڈ ایسیسریز جو آپ اپنی ڈیوائسز کے ساتھ یوز کر رہے ہیں!
+                    </p>
+                  </div>
+                  <div class="border-t border-slate-900 pt-2 text-xs text-slate-400">
+                    <span class="font-semibold text-slate-300">English:</span> "We often wonder why our expensive devices suddenly slow down or keep breaking. Do you know the real reason? It's the local, substandard accessories you're using with your devices!"
+                  </div>
+                </div>
+
+                <!-- Cues -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                  <div class="bg-slate-900/80 p-3 rounded-lg border border-slate-800">
+                    <span class="font-bold text-cyan-400 block mb-1">🎥 Camera & Lighting:</span>
+                    Medium-close shot, slight dolly-in. Moody, low-key crimson red warning lights in background.
+                  </div>
+                  <div class="bg-slate-900/80 p-3 rounded-lg border border-slate-800">
+                    <span class="font-bold text-cyan-400 block mb-1">🔊 SFX & Music:</span>
+                    Electrical static buzz, dramatic bass pulse at <em class="text-slate-300">"Asli waja pata hai kya hai?"</em> Tense synth intro.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Audio Player Bar -->
+              <div class="flex items-center justify-between bg-slate-950/90 px-4 py-3 rounded-xl border border-slate-800">
+                <div class="flex items-center space-x-3">
+                  <button onclick="playAudio('audio-scene1', this)" class="w-10 h-10 rounded-full bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-400 flex items-center justify-center transition-colors">
+                    <svg class="w-5 h-5 fill-current play-icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    <svg class="w-5 h-5 fill-current pause-icon hidden" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+                  </button>
+                  <div>
+                    <div class="text-xs font-semibold text-white">Scene 1 Voiceover (Roman Urdu)</div>
+                    <div class="text-[11px] text-slate-400">AI Synthesized Tech Doctor Voice</div>
+                  </div>
+                </div>
+                <audio id="audio-scene1" src="media/scene1_audio.mp3" onended="audioEnded(this)"></audio>
+                <span class="text-xs font-mono text-slate-500">00:08</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SCENE 2 -->
+        <div class="group bg-slate-900/60 border border-slate-800 rounded-2xl overflow-hidden hover:border-slate-700 transition-all duration-300">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-0">
+            <!-- Image Column -->
+            <div class="lg:col-span-5 relative bg-black flex items-center justify-center overflow-hidden border-b lg:border-b-0 lg:border-r border-slate-800">
+              <img src="media/scene2_solution.jpg" alt="Scene 2 Solution" class="w-full h-72 lg:h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute top-4 left-4 bg-cyan-600/90 text-white text-xs font-bold px-3 py-1.5 rounded-lg shadow-lg uppercase tracking-wider backdrop-blur-sm">
+                Scene 2: Solution & Intro (0:08 - 0:17)
+              </div>
+              <div class="absolute bottom-4 left-4 right-4 bg-dark-950/80 backdrop-blur-md px-3 py-2 rounded-lg border border-slate-800/80 text-xs text-slate-300">
+                <span class="text-cyan-400 font-semibold">Visual:</span> Tech Doctor smiles confidently, steps forward into a bright, clean white/teal laboratory.
+              </div>
+            </div>
+            <!-- Details Column -->
+            <div class="lg:col-span-7 p-6 md:p-8 flex flex-col justify-between space-y-6">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <h3 class="text-xl font-bold text-white flex items-center gap-2">
+                    <span>2. Brand Solution & Mascot Intro</span>
+                  </h3>
+                  <span class="text-xs font-semibold px-2.5 py-1 rounded bg-cyan-500/10 text-cyan-400 border border-cyan-500/20">
+                    Duration: 9s
+                  </span>
+                </div>
+
+                <!-- Dialogue box -->
+                <div class="bg-slate-950/80 rounded-xl p-4 border border-slate-800/80 space-y-3">
+                  <div>
+                    <div class="text-xs uppercase tracking-wider font-semibold text-cyan-400 mb-1">Roman Urdu Dialogue:</div>
+                    <p class="text-slate-100 font-medium text-base italic leading-relaxed">
+                      "Lekin ab fikar ki koi zaroorat nahi! Aapka apna Tech Doctor yaani i Dolphin Online le kar aya hai aapki tech problems ka mukamal hal."
+                    </p>
+                  </div>
+                  <div class="border-t border-slate-900 pt-3">
+                    <div class="text-xs uppercase tracking-wider font-semibold text-slate-500 mb-1">Urdu Script:</div>
+                    <p class="urdu-text text-lg text-slate-200">
+                      لیکن اب فکر کی کوئی ضرورت نہیں! آپ کا اپنا ٹیک ڈاکٹر یعنی آئی ڈولفن آن لائن لے کر آیا ہے آپ کی ٹیک پرابلمز کا مکمل حل۔
+                    </p>
+                  </div>
+                  <div class="border-t border-slate-900 pt-2 text-xs text-slate-400">
+                    <span class="font-semibold text-slate-300">English:</span> "But now there's no need to worry! Your very own Tech Doctor—i Dolphin Online—brings you the complete solution to your tech problems."
+                  </div>
+                </div>
+
+                <!-- Cues -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                  <div class="bg-slate-900/80 p-3 rounded-lg border border-slate-800">
+                    <span class="font-bold text-cyan-400 block mb-1">🎥 Camera & Lighting:</span>
+                    Whip-pan transition into high-key, clean white and cyan neon lighting. Tech Doctor walks toward camera with friendly confidence.
+                  </div>
+                  <div class="bg-slate-900/80 p-3 rounded-lg border border-slate-800">
+                    <span class="font-bold text-cyan-400 block mb-1">🔊 SFX & Music:</span>
+                    Uplifting transition chime. Music drops into an energetic, upbeat tech-pop groove.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Audio Player Bar -->
+              <div class="flex items-center justify-between bg-slate-950/90 px-4 py-3 rounded-xl border border-slate-800">
+                <div class="flex items-center space-x-3">
+                  <button onclick="playAudio('audio-scene2', this)" class="w-10 h-10 rounded-full bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-400 flex items-center justify-center transition-colors">
+                    <svg class="w-5 h-5 fill-current play-icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    <svg class="w-5 h-5 fill-current pause-icon hidden" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+                  </button>
+                  <div>
+                    <div class="text-xs font-semibold text-white">Scene 2 Voiceover (Roman Urdu)</div>
+                    <div class="text-[11px] text-slate-400">AI Synthesized Tech Doctor Voice</div>
+                  </div>
+                </div>
+                <audio id="audio-scene2" src="media/scene2_audio.mp3" onended="audioEnded(this)"></audio>
+                <span class="text-xs font-mono text-slate-500">00:09</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SCENE 3 -->
+        <div class="group bg-slate-900/60 border border-slate-800 rounded-2xl overflow-hidden hover:border-slate-700 transition-all duration-300">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-0">
+            <!-- Image Column -->
+            <div class="lg:col-span-5 relative bg-black flex items-center justify-center overflow-hidden border-b lg:border-b-0 lg:border-r border-slate-800">
+              <img src="media/scene3_products.jpg" alt="Scene 3 Products" class="w-full h-72 lg:h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute top-4 left-4 bg-blue-600/90 text-white text-xs font-bold px-3 py-1.5 rounded-lg shadow-lg uppercase tracking-wider backdrop-blur-sm">
+                Scene 3: Core Value Proposition (0:17 - 0:30)
+              </div>
+              <div class="absolute bottom-4 left-4 right-4 bg-dark-950/80 backdrop-blur-md px-3 py-2 rounded-lg border border-slate-800/80 text-xs text-slate-300">
+                <span class="text-cyan-400 font-semibold">Visual:</span> Slick product shots of braided fast cables, GaN chargers, and premium gadgets with glowing reflections.
+              </div>
+            </div>
+            <!-- Details Column -->
+            <div class="lg:col-span-7 p-6 md:p-8 flex flex-col justify-between space-y-6">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <h3 class="text-xl font-bold text-white flex items-center gap-2">
+                    <span>3. Core Value Proposition & Product Showcase</span>
+                  </h3>
+                  <span class="text-xs font-semibold px-2.5 py-1 rounded bg-blue-500/10 text-blue-400 border border-blue-500/20">
+                    Duration: 13s
+                  </span>
+                </div>
+
+                <!-- Dialogue box -->
+                <div class="bg-slate-950/80 rounded-xl p-4 border border-slate-800/80 space-y-3">
+                  <div>
+                    <div class="text-xs uppercase tracking-wider font-semibold text-cyan-400 mb-1">Roman Urdu Dialogue:</div>
+                    <p class="text-slate-100 font-medium text-base italic leading-relaxed">
+                      "Hamare paas sirf aur sirf high-quality accessories milti hain jo na sirf aapki devices ki life barhati hain, balkay unhein deti hain maximum performance aur safety. Fast chargers, smart cables, aur har tarah ke premium gadgets—sab kuch ab aik hi jaga par!"
+                    </p>
+                  </div>
+                  <div class="border-t border-slate-900 pt-3">
+                    <div class="text-xs uppercase tracking-wider font-semibold text-slate-500 mb-1">Urdu Script:</div>
+                    <p class="urdu-text text-lg text-slate-200">
+                      ہمارے پاس صرف اور صرف ہائی کوالٹی ایسیسریز ملتی ہیں جو نہ صرف آپ کی ڈیوائسز کی لائف بڑھاتی ہیں، بلکہ انہیں دیتی ہیں میکسیمم پرفارمنس اور سیفٹی۔ فاسٹ چارجرز، سمارٹ کیبلز، اور ہر طرح کے پریمیم گیجٹس—سب کچھ اب ایک ہی جگہ پر!
+                    </p>
+                  </div>
+                  <div class="border-t border-slate-900 pt-2 text-xs text-slate-400">
+                    <span class="font-semibold text-slate-300">English:</span> "We offer only high-quality accessories that not only extend your device's life but also give them maximum performance and safety. Fast chargers, smart cables, and all kinds of premium gadgets—everything in one place!"
+                  </div>
+                </div>
+
+                <!-- Cues -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                  <div class="bg-slate-900/80 p-3 rounded-lg border border-slate-800">
+                    <span class="font-bold text-cyan-400 block mb-1">🎥 Camera & Lighting:</span>
+                    Smooth slider B-roll macro shots of high-end accessories. Floating UI badges for "100% Safety", "Fast Charging", & "Long Life".
+                  </div>
+                  <div class="bg-slate-900/80 p-3 rounded-lg border border-slate-800">
+                    <span class="font-bold text-cyan-400 block mb-1">🔊 SFX & Music:</span>
+                    Snappy product clicks, power-up charging chime ("ding!") when charger connects. Rhythmic driving beat.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Audio Player Bar -->
+              <div class="flex items-center justify-between bg-slate-950/90 px-4 py-3 rounded-xl border border-slate-800">
+                <div class="flex items-center space-x-3">
+                  <button onclick="playAudio('audio-scene3', this)" class="w-10 h-10 rounded-full bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-400 flex items-center justify-center transition-colors">
+                    <svg class="w-5 h-5 fill-current play-icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    <svg class="w-5 h-5 fill-current pause-icon hidden" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+                  </button>
+                  <div>
+                    <div class="text-xs font-semibold text-white">Scene 3 Voiceover (Roman Urdu)</div>
+                    <div class="text-[11px] text-slate-400">AI Synthesized Tech Doctor Voice</div>
+                  </div>
+                </div>
+                <audio id="audio-scene3" src="media/scene3_audio.mp3" onended="audioEnded(this)"></audio>
+                <span class="text-xs font-mono text-slate-500">00:13</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SCENE 4 -->
+        <div class="group bg-slate-900/60 border border-slate-800 rounded-2xl overflow-hidden hover:border-slate-700 transition-all duration-300">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-0">
+            <!-- Image Column -->
+            <div class="lg:col-span-5 relative bg-black flex items-center justify-center overflow-hidden border-b lg:border-b-0 lg:border-r border-slate-800">
+              <img src="media/scene4_cta.jpg" alt="Scene 4 CTA" class="w-full h-72 lg:h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute top-4 left-4 bg-emerald-600/90 text-white text-xs font-bold px-3 py-1.5 rounded-lg shadow-lg uppercase tracking-wider backdrop-blur-sm">
+                Scene 4: Call to Action (0:30 - 0:40)
+              </div>
+              <div class="absolute bottom-4 left-4 right-4 bg-dark-950/80 backdrop-blur-md px-3 py-2 rounded-lg border border-slate-800/80 text-xs text-slate-300">
+                <span class="text-cyan-400 font-semibold">Visual:</span> Friendly gesture towards bottom lower-third banner with ordering details and brand name.
+              </div>
+            </div>
+            <!-- Details Column -->
+            <div class="lg:col-span-7 p-6 md:p-8 flex flex-col justify-between space-y-6">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <h3 class="text-xl font-bold text-white flex items-center gap-2">
+                    <span>4. Call to Action (CTA) & Quality Pledge</span>
+                  </h3>
+                  <span class="text-xs font-semibold px-2.5 py-1 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+                    Duration: 10s
+                  </span>
+                </div>
+
+                <!-- Dialogue box -->
+                <div class="bg-slate-950/80 rounded-xl p-4 border border-slate-800/80 space-y-3">
+                  <div>
+                    <div class="text-xs uppercase tracking-wider font-semibold text-cyan-400 mb-1">Roman Urdu Dialogue:</div>
+                    <p class="text-slate-100 font-medium text-base italic leading-relaxed">
+                      "Toh phir der kis baat ki? Aaj hi apni tech life ko upgrade karein. Quality se samjhota bilkul nahi! Order karein sirf i Dolphin Online se."
+                    </p>
+                  </div>
+                  <div class="border-t border-slate-900 pt-3">
+                    <div class="text-xs uppercase tracking-wider font-semibold text-slate-500 mb-1">Urdu Script:</div>
+                    <p class="urdu-text text-lg text-slate-200">
+                      تو پھر دیر کس بات کی؟ آج ہی اپنی ٹیک لائف کو اپ گریڈ کریں۔ کوالٹی سے سمجھوتہ بالکل نہیں! آرڈر کریں صرف آئی ڈولفن آن لائن سے۔
+                    </p>
+                  </div>
+                  <div class="border-t border-slate-900 pt-2 text-xs text-slate-400">
+                    <span class="font-semibold text-slate-300">English:</span> "So what are you waiting for? Upgrade your tech life today. Zero compromise on quality! Order now only from i Dolphin Online."
+                  </div>
+                </div>
+
+                <!-- Cues -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                  <div class="bg-slate-900/80 p-3 rounded-lg border border-slate-800">
+                    <span class="font-bold text-cyan-400 block mb-1">🎥 Camera & Lighting:</span>
+                    Warm eye-level shot. Tech Doctor gestures down toward animated CTA banner. Clean bokeh background.
+                  </div>
+                  <div class="bg-slate-900/80 p-3 rounded-lg border border-slate-800">
+                    <span class="font-bold text-cyan-400 block mb-1">🔊 SFX & Music:</span>
+                    Positive notification alert sound on <em class="text-slate-300">"Order karein"</em>. Climax music build.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Audio Player Bar -->
+              <div class="flex items-center justify-between bg-slate-950/90 px-4 py-3 rounded-xl border border-slate-800">
+                <div class="flex items-center space-x-3">
+                  <button onclick="playAudio('audio-scene4', this)" class="w-10 h-10 rounded-full bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-400 flex items-center justify-center transition-colors">
+                    <svg class="w-5 h-5 fill-current play-icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    <svg class="w-5 h-5 fill-current pause-icon hidden" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+                  </button>
+                  <div>
+                    <div class="text-xs font-semibold text-white">Scene 4 Voiceover (Roman Urdu)</div>
+                    <div class="text-[11px] text-slate-400">AI Synthesized Tech Doctor Voice</div>
+                  </div>
+                </div>
+                <audio id="audio-scene4" src="media/scene4_audio.mp3" onended="audioEnded(this)"></audio>
+                <span class="text-xs font-mono text-slate-500">00:10</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- OUTRO -->
+        <div class="group bg-slate-900/60 border border-slate-800 rounded-2xl overflow-hidden hover:border-slate-700 transition-all duration-300">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-0">
+            <!-- Image Column -->
+            <div class="lg:col-span-5 relative bg-black flex items-center justify-center overflow-hidden border-b lg:border-b-0 lg:border-r border-slate-800">
+              <img src="media/outro_logo.jpg" alt="Outro Logo" class="w-full h-72 lg:h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute top-4 left-4 bg-purple-600/90 text-white text-xs font-bold px-3 py-1.5 rounded-lg shadow-lg uppercase tracking-wider backdrop-blur-sm">
+                Outro: Logo & Tagline (0:40 - 0:45)
+              </div>
+              <div class="absolute bottom-4 left-4 right-4 bg-dark-950/80 backdrop-blur-md px-3 py-2 rounded-lg border border-slate-800/80 text-xs text-slate-300">
+                <span class="text-cyan-400 font-semibold">Visual:</span> Sleek 3D logo animation with cyan/blue neon wave effects and website link.
+              </div>
+            </div>
+            <!-- Details Column -->
+            <div class="lg:col-span-7 p-6 md:p-8 flex flex-col justify-between space-y-6">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <h3 class="text-xl font-bold text-white flex items-center gap-2">
+                    <span>5. Brand Mnemonic Outro & Tagline</span>
+                  </h3>
+                  <span class="text-xs font-semibold px-2.5 py-1 rounded bg-purple-500/10 text-purple-400 border border-purple-500/20">
+                    Duration: 5s
+                  </span>
+                </div>
+
+                <!-- Dialogue box -->
+                <div class="bg-slate-950/80 rounded-xl p-4 border border-slate-800/80 space-y-3">
+                  <div>
+                    <div class="text-xs uppercase tracking-wider font-semibold text-cyan-400 mb-1">Roman Urdu Tagline Voiceover:</div>
+                    <p class="text-slate-100 font-medium text-base italic leading-relaxed">
+                      "i Dolphin Online. Aapka apna Tech Doctor. Upgrade your tech life today!"
+                    </p>
+                  </div>
+                  <div class="border-t border-slate-900 pt-3">
+                    <div class="text-xs uppercase tracking-wider font-semibold text-slate-500 mb-1">Urdu Script:</div>
+                    <p class="urdu-text text-lg text-slate-200">
+                      آئی ڈولفن آن لائن۔ آپ کا اپنا ٹیک ڈاکٹر۔
+                    </p>
+                  </div>
+                  <div class="border-t border-slate-900 pt-2 text-xs text-slate-400">
+                    <span class="font-semibold text-slate-300">English:</span> "i Dolphin Online. Your own Tech Doctor. Upgrade your tech life today!"
+                  </div>
+                </div>
+
+                <!-- Cues -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                  <div class="bg-slate-900/80 p-3 rounded-lg border border-slate-800">
+                    <span class="font-bold text-cyan-400 block mb-1">🎥 Graphics & End-Card:</span>
+                    Logo animation with electric blue ripples. Display QR code, website URL, and social media icons.
+                  </div>
+                  <div class="bg-slate-900/80 p-3 rounded-lg border border-slate-800">
+                    <span class="font-bold text-cyan-400 block mb-1">🔊 SFX & Music:</span>
+                    Signature mnemonic brand audio jingle fading out on a clean synth chord.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Audio Player Bar -->
+              <div class="flex items-center justify-between bg-slate-950/90 px-4 py-3 rounded-xl border border-slate-800">
+                <div class="flex items-center space-x-3">
+                  <button onclick="playAudio('audio-outro', this)" class="w-10 h-10 rounded-full bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-400 flex items-center justify-center transition-colors">
+                    <svg class="w-5 h-5 fill-current play-icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    <svg class="w-5 h-5 fill-current pause-icon hidden" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+                  </button>
+                  <div>
+                    <div class="text-xs font-semibold text-white">Outro Mnemonic Voiceover</div>
+                    <div class="text-[11px] text-slate-400">AI Synthesized Tech Doctor Voice</div>
+                  </div>
+                </div>
+                <audio id="audio-outro" src="media/outro_audio.mp3" onended="audioEnded(this)"></audio>
+                <span class="text-xs font-mono text-slate-500">00:05</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- TAB 2: FULL SCRIPT TABLE -->
+    <div id="content-script" class="tab-content hidden space-y-6">
+      <div class="bg-slate-900/60 border border-slate-800 rounded-2xl p-6 md:p-8 space-y-6">
+        <div class="flex items-center justify-between">
+          <div>
+            <h2 class="text-xl font-bold text-white">Full Multi-Lingual Production Script</h2>
+            <p class="text-slate-400 text-sm">Synchronized Roman Urdu, Urdu script, English translation, and directorial timings.</p>
+          </div>
+          <span class="text-xs font-mono text-cyan-400 bg-cyan-500/10 px-3 py-1.5 rounded-lg border border-cyan-500/20">Total Duration: 45 Seconds</span>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-slate-800 text-xs uppercase tracking-wider text-slate-400 bg-slate-950/60">
+                <th class="p-4 rounded-tl-xl">Scene & Timing</th>
+                <th class="p-4">Roman Urdu Dialogue</th>
+                <th class="p-4">Urdu Script (اردو)</th>
+                <th class="p-4">English Translation</th>
+                <th class="p-4 rounded-tr-xl">Audio / SFX Cue</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-800 text-sm">
+              <tr class="hover:bg-slate-800/40 transition-colors">
+                <td class="p-4 font-semibold text-cyan-400 align-top whitespace-nowrap">
+                  Scene 1: Hook<br>
+                  <span class="text-xs text-slate-500 font-normal">0:00 - 0:08 (8s)</span>
+                </td>
+                <td class="p-4 text-slate-200 align-top">
+                  "Aksar hum yeh sochtay hain ke hamari expensive devices achanak slow kyun ho jati hain ya bar bar kharab kyun hoti hain? Asli waja pata hai kya hai? Woh local aur substandard accessories jo aap apni devices ke sath use kar rahe hain!"
+                </td>
+                <td class="p-4 urdu-text text-base text-slate-200 align-top">
+                  اکثر ہم یہ سوچتے ہیں کہ ہماری مہنگی ڈیوائسز اچانک سلو کیوں ہو جاتی ہیں یا بار بار خراب کیوں ہوتی ہیں؟ اصلی وجہ پتہ ہے کیا ہے؟ وہ لوکل اور سب سٹینڈرڈ ایسیسریز جو آپ اپنی ڈیوائسز کے ساتھ یوز کر رہے ہیں!
+                </td>
+                <td class="p-4 text-slate-400 align-top">
+                  "We often wonder why our expensive devices suddenly slow down or keep breaking. Do you know the real reason? It's the local, substandard accessories you're using with your devices!"
+                </td>
+                <td class="p-4 text-xs text-slate-300 align-top">
+                  Subtle electrical static buzz, dramatic bass pulse at <em class="text-cyan-400">"Asli waja pata hai kya hai?"</em> Tense synth drone.
+                </td>
+              </tr>
+
+              <tr class="hover:bg-slate-800/40 transition-colors">
+                <td class="p-4 font-semibold text-cyan-400 align-top whitespace-nowrap">
+                  Scene 2: Solution<br>
+                  <span class="text-xs text-slate-500 font-normal">0:08 - 0:17 (9s)</span>
+                </td>
+                <td class="p-4 text-slate-200 align-top">
+                  "Lekin ab fikar ki koi zaroorat nahi! Aapka apna Tech Doctor yaani i Dolphin Online le kar aya hai aapki tech problems ka mukamal hal."
+                </td>
+                <td class="p-4 urdu-text text-base text-slate-200 align-top">
+                  لیکن اب فکر کی کوئی ضرورت نہیں! آپ کا اپنا ٹیک ڈاکٹر یعنی آئی ڈولفن آن لائن لے کر آیا ہے آپ کی ٹیک پرابلمز کا مکمل حل۔
+                </td>
+                <td class="p-4 text-slate-400 align-top">
+                  "But now there's no need to worry! Your very own Tech Doctor—i Dolphin Online—brings you the complete solution to your tech problems."
+                </td>
+                <td class="p-4 text-xs text-slate-300 align-top">
+                  Uplifting transition chime. Music drops into an energetic, upbeat, inspiring tech-pop groove.
+                </td>
+              </tr>
+
+              <tr class="hover:bg-slate-800/40 transition-colors">
+                <td class="p-4 font-semibold text-cyan-400 align-top whitespace-nowrap">
+                  Scene 3: Value Prop<br>
+                  <span class="text-xs text-slate-500 font-normal">0:17 - 0:30 (13s)</span>
+                </td>
+                <td class="p-4 text-slate-200 align-top">
+                  "Hamare paas sirf aur sirf high-quality accessories milti hain jo na sirf aapki devices ki life barhati hain, balkay unhein deti hain maximum performance aur safety. Fast chargers, smart cables, aur har tarah ke premium gadgets—sab kuch ab aik hi jaga par!"
+                </td>
+                <td class="p-4 urdu-text text-base text-slate-200 align-top">
+                  ہمارے پاس صرف اور صرف ہائی کوالٹی ایسیسریز ملتی ہیں جو نہ صرف آپ کی ڈیوائسز کی لائف بڑھاتی ہیں، بلکہ انہیں دیتی ہیں میکسیمم پرفارمنس اور سیفٹی۔ فاسٹ چارجرز، سمارٹ کیبلز، اور ہر طرح کے پریمیم گیجٹس—سب کچھ اب ایک ہی جگہ پر!
+                </td>
+                <td class="p-4 text-slate-400 align-top">
+                  "We offer only high-quality accessories that not only extend your device's life but also give them maximum performance and safety. Fast chargers, smart cables, and all kinds of premium gadgets—everything in one place!"
+                </td>
+                <td class="p-4 text-xs text-slate-300 align-top">
+                  Snappy product clicks, power-up charging chime ("ding!") when charger connects. Rhythmic driving beat.
+                </td>
+              </tr>
+
+              <tr class="hover:bg-slate-800/40 transition-colors">
+                <td class="p-4 font-semibold text-cyan-400 align-top whitespace-nowrap">
+                  Scene 4: CTA<br>
+                  <span class="text-xs text-slate-500 font-normal">0:30 - 0:40 (10s)</span>
+                </td>
+                <td class="p-4 text-slate-200 align-top">
+                  "Toh phir der kis baat ki? Aaj hi apni tech life ko upgrade karein. Quality se samjhota bilkul nahi! Order karein sirf i Dolphin Online se."
+                </td>
+                <td class="p-4 urdu-text text-base text-slate-200 align-top">
+                  تو پھر دیر کس بات کی؟ آج ہی اپنی ٹیک لائف کو اپ گریڈ کریں۔ کوالٹی سے سمجھوتہ بالکل نہیں! آرڈر کریں صرف آئی ڈولفن آن لائن سے۔
+                </td>
+                <td class="p-4 text-slate-400 align-top">
+                  "So what are you waiting for? Upgrade your tech life today. Zero compromise on quality! Order now only from i Dolphin Online."
+                </td>
+                <td class="p-4 text-xs text-slate-300 align-top">
+                  Positive notification alert sound on <em class="text-cyan-400">"Order karein"</em>. Energetic climax music build.
+                </td>
+              </tr>
+
+              <tr class="hover:bg-slate-800/40 transition-colors">
+                <td class="p-4 font-semibold text-cyan-400 align-top whitespace-nowrap">
+                  Outro: Tagline<br>
+                  <span class="text-xs text-slate-500 font-normal">0:40 - 0:45 (5s)</span>
+                </td>
+                <td class="p-4 text-slate-200 align-top">
+                  "i Dolphin Online. Aapka apna Tech Doctor. Upgrade your tech life today!"
+                </td>
+                <td class="p-4 urdu-text text-base text-slate-200 align-top">
+                  آئی ڈولفن آن لائن۔ آپ کا اپنا ٹیک ڈاکٹر۔
+                </td>
+                <td class="p-4 text-slate-400 align-top">
+                  "i Dolphin Online. Your own Tech Doctor. Upgrade your tech life today!"
+                </td>
+                <td class="p-4 text-xs text-slate-300 align-top">
+                  Signature mnemonic brand audio jingle fading out on final chord.
+                </td>
+              </tr>
+
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 3: DIRECTING & STYLING -->
+    <div id="content-directing" class="tab-content hidden space-y-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Character Styling Card -->
+        <div class="bg-slate-900/60 border border-slate-800 rounded-2xl p-6 md:p-8 space-y-4">
+          <div class="flex items-center space-x-3">
+            <div class="w-10 h-10 rounded-xl bg-cyan-500/10 flex items-center justify-center text-cyan-400 text-xl font-bold">
+              👔
+            </div>
+            <h3 class="text-lg font-bold text-white">Character & Wardrobe: "Tech Doctor"</h3>
+          </div>
+          <ul class="space-y-3 text-sm text-slate-300">
+            <li class="flex items-start gap-2">
+              <span class="text-cyan-400 font-bold">•</span>
+              <span><strong>Aesthetic:</strong> Smart-casual modern tech-lab aesthetic. Friendly, knowledgeable, and highly trustworthy Pakistani tech professional.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-cyan-400 font-bold">•</span>
+              <span><strong>Wardrobe:</strong> Navy blue or charcoal crew-neck base shirt paired with a tailored, pristine white or dark grey modern tech-coat with an embroidered <strong>i Dolphin</strong> emblem on the left pocket.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-cyan-400 font-bold">•</span>
+              <span><strong>Performance Notes:</strong> In Scene 1, show genuine concern like a doctor diagnosing a critical problem. In Scene 2–4, transition to a charismatic, confident smile that reassures the viewer.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Lighting & Color Transformation Card -->
+        <div class="bg-slate-900/60 border border-slate-800 rounded-2xl p-6 md:p-8 space-y-4">
+          <div class="flex items-center space-x-3">
+            <div class="w-10 h-10 rounded-xl bg-blue-500/10 flex items-center justify-center text-blue-400 text-xl font-bold">
+              💡
+            </div>
+            <h3 class="text-lg font-bold text-white">Lighting & Color Palette Shift</h3>
+          </div>
+          <div class="space-y-4 text-sm text-slate-300">
+            <div class="p-4 rounded-xl bg-slate-950 border border-slate-800">
+              <div class="font-bold text-red-400 mb-1">Scene 1: Problem Hook (Low-Key Moody)</div>
+              <p class="text-xs text-slate-400">Dark background, crimson red LED warning reflections (#EF4444), shadow contrast to symbolize frustration, damaged cables, and device danger.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-950 border border-slate-800">
+              <div class="font-bold text-cyan-400 mb-1">Scene 2–4: Solution (High-Key Bright & Clean)</div>
+              <p class="text-xs text-slate-400">Crisp daylight-balanced whites, electric blue (#0066FF) and cyan (#00E5FF) neon accents to evoke trust, fast charging speed, safety, and modern sophistication.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 4: GRAPHICS & LOWER-THIRDS -->
+    <div id="content-graphics" class="tab-content hidden space-y-6">
+      <div class="bg-slate-900/60 border border-slate-800 rounded-2xl p-6 md:p-8 space-y-6">
+        <div>
+          <h2 class="text-xl font-bold text-white">On-Screen Graphics & Lower-Thirds Cue Sheet</h2>
+          <p class="text-slate-400 text-sm">Visual overlay specifications for editor and motion graphics designer.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="p-5 rounded-xl bg-slate-950 border border-slate-800 space-y-2">
+            <div class="flex justify-between items-center text-xs">
+              <span class="font-bold text-red-400 uppercase">Scene 1 (0:02 - 0:06)</span>
+              <span class="text-slate-500 font-mono">Top-Right Overlay</span>
+            </div>
+            <div class="font-bold text-white text-base">⚠️ SLOW CHARGING? BATTERY DAMAGE?</div>
+            <p class="text-xs text-slate-400">Animated glowing red badge with subtle glitch effect to reinforce dialogue on substandard accessories.</p>
+          </div>
+
+          <div class="p-5 rounded-xl bg-slate-950 border border-slate-800 space-y-2">
+            <div class="flex justify-between items-center text-xs">
+              <span class="font-bold text-cyan-400 uppercase">Scene 2 (0:09 - 0:15)</span>
+              <span class="text-slate-500 font-mono">Lower-Third Nameplate</span>
+            </div>
+            <div class="font-bold text-white text-base">👨‍⚕️ TECH DOCTOR — i Dolphin Online</div>
+            <p class="text-xs text-slate-400">Sleek frosted glass (glassmorphism) card slide-in from left with cyan accent bar.</p>
+          </div>
+
+          <div class="p-5 rounded-xl bg-slate-950 border border-slate-800 space-y-2">
+            <div class="flex justify-between items-center text-xs">
+              <span class="font-bold text-blue-400 uppercase">Scene 3 (0:18 - 0:28)</span>
+              <span class="text-slate-500 font-mono">Floating Product Badges</span>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <span class="px-2.5 py-1 rounded bg-cyan-500/10 text-cyan-400 text-xs font-semibold">⚡ 100% Fast Charging</span>
+              <span class="px-2.5 py-1 rounded bg-blue-500/10 text-blue-400 text-xs font-semibold">🛡️ Smart Protection</span>
+              <span class="px-2.5 py-1 rounded bg-purple-500/10 text-purple-400 text-xs font-semibold">💪 Durable Cable</span>
+            </div>
+            <p class="text-xs text-slate-400 pt-1">3D floating callouts tracking alongside product macro shots.</p>
+          </div>
+
+          <div class="p-5 rounded-xl bg-slate-950 border border-slate-800 space-y-2">
+            <div class="flex justify-between items-center text-xs">
+              <span class="font-bold text-emerald-400 uppercase">Scene 4 & Outro (0:30 - 0:45)</span>
+              <span class="text-slate-500 font-mono">Bottom CTA Banner</span>
+            </div>
+            <div class="font-bold text-white text-base">🛒 ORDER: www.idolphinonline.com</div>
+            <p class="text-xs text-slate-400">High-contrast cyan & dark blue bar with pulsating "Order Now" button and WhatsApp number.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 5: SOCIAL MEDIA MARKETING PACK -->
+    <div id="content-marketing" class="tab-content hidden space-y-6">
+      <div class="bg-slate-900/60 border border-slate-800 rounded-2xl p-6 md:p-8 space-y-6">
+        <div>
+          <h2 class="text-xl font-bold text-white">Social Media & Performance Marketing Strategy</h2>
+          <p class="text-slate-400 text-sm">Ready-to-use captions, hooks, and hashtags for Instagram Reels, TikTok, Facebook, and YouTube Shorts.</p>
+        </div>
+
+        <div class="space-y-6">
+          <div class="p-5 rounded-xl bg-slate-950 border border-slate-800 space-y-3">
+            <div class="text-xs font-bold text-cyan-400 uppercase">Option 1: Curiosity & Problem-Solving Hook</div>
+            <p class="text-slate-200 text-sm leading-relaxed font-medium">
+              Aapka phone slow kyun ho raha hai? 📱💔 Asli waja janiye hamare Tech Doctor se! Don't ruin your expensive devices with cheap cables. Upgrade to premium quality with <strong>i Dolphin Online</strong>. Order now! 🚀⚡<br><br>
+              <span class="text-cyan-400 text-xs">#iDolphinOnline #TechDoctor #TechAccessories #FastCharger #PakTech #MobileAccessories #TechGadgets #OnlineShoppingPK #RomanUrdu #GadgetLover</span>
+            </p>
+          </div>
+
+          <div class="p-5 rounded-xl bg-slate-950 border border-slate-800 space-y-3">
+            <div class="text-xs font-bold text-cyan-400 uppercase">Option 2: Direct Benefit & Quality Pledge</div>
+            <p class="text-slate-200 text-sm leading-relaxed font-medium">
+              Quality se samjhota bilkul nahi! 💯 Say goodbye to burnt chargers & slow battery charging. <strong>i Dolphin Online</strong> le kar aya hai 100% safe aur fast accessories. Aaj hi order karein! 👇<br><br>
+              <span class="text-cyan-400 text-xs">#iDolphinOnline #TechDoctor #FastCharger #SmartCables #PakistanShopping #GadgetsPK #QualityTech</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Automated Storyboard Video Player Modal -->
+  <div id="player-modal" class="fixed inset-0 z-50 bg-black/90 backdrop-blur-lg hidden flex-col items-center justify-center p-4 md:p-8">
+    <div class="max-w-4xl w-full bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-2xl flex flex-col">
+      <!-- Modal Header -->
+      <div class="flex items-center justify-between px-6 py-4 bg-slate-950 border-b border-slate-800">
+        <div class="flex items-center space-x-3">
+          <span class="w-3 h-3 rounded-full bg-cyan-400 animate-pulse"></span>
+          <h3 class="text-sm font-bold text-white uppercase tracking-wider" id="player-scene-title">Scene 1: Hook (0:00 - 0:08)</h3>
+        </div>
+        <button onclick="closePlayerModal()" class="text-slate-400 hover:text-white transition-colors p-1">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- Modal Image Viewport -->
+      <div class="relative w-full h-80 md:h-[420px] bg-black flex items-center justify-center overflow-hidden">
+        <img id="player-image" src="media/scene1_hook.jpg" class="w-full h-full object-cover transition-all duration-700" alt="Storyboard Frame" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+        
+        <!-- On-screen caption overlay -->
+        <div class="absolute bottom-6 left-6 right-6 max-w-2xl">
+          <p id="player-caption" class="text-white font-semibold text-lg md:text-xl leading-relaxed drop-shadow-lg">
+            "Aksar hum yeh sochtay hain ke hamari expensive devices achanak slow kyun ho jati hain ya bar bar kharab kyun hoti hain?"
+          </p>
+          <p id="player-english" class="text-xs text-cyan-300 mt-1 drop-shadow">
+            "We often wonder why our expensive devices suddenly slow down or keep breaking..."
+          </p>
+        </div>
+      </div>
+
+      <!-- Modal Controls & Progress -->
+      <div class="p-6 bg-slate-950 space-y-4">
+        <!-- Progress bar -->
+        <div class="flex items-center space-x-3">
+          <span class="text-xs font-mono text-slate-500" id="player-time-current">0:00</span>
+          <div class="flex-1 bg-slate-800 h-2 rounded-full overflow-hidden">
+            <div id="player-progress-bar" class="bg-gradient-to-r from-cyan-400 to-blue-500 h-full w-0 transition-all duration-300"></div>
+          </div>
+          <span class="text-xs font-mono text-slate-500">0:45</span>
+        </div>
+
+        <!-- Buttons -->
+        <div class="flex items-center justify-between">
+          <div class="flex items-center space-x-3">
+            <button onclick="prevScene()" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-white transition-colors">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+            </button>
+            <button id="player-play-btn" onclick="togglePlayer()" class="flex items-center space-x-2 px-5 py-2 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-black font-bold shadow-lg shadow-cyan-500/20 transition-all">
+              <svg id="modal-play-icon" class="w-5 h-5 fill-current hidden" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              <svg id="modal-pause-icon" class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+              <span id="modal-play-text">Pause</span>
+            </button>
+            <button onclick="nextScene()" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-white transition-colors">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+          <div class="text-xs font-semibold text-slate-400">
+            Scene <span id="player-scene-number">1</span> of 5
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Tab switching logic
+    function switchTab(tabId) {
+      document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.remove('bg-cyan-500/10', 'text-cyan-400', 'border', 'border-cyan-500/30');
+        btn.classList.add('text-slate-400');
+      });
+      document.getElementById('content-' + tabId).classList.remove('hidden');
+      const activeBtn = document.getElementById('tab-' + tabId);
+      activeBtn.classList.remove('text-slate-400');
+      activeBtn.classList.add('bg-cyan-500/10', 'text-cyan-400', 'border', 'border-cyan-500/30');
+    }
+
+    // Individual Voiceover Audio Control
+    let currentlyPlayingAudio = null;
+    let currentlyPlayingBtn = null;
+
+    function playAudio(audioId, btn) {
+      const audioEl = document.getElementById(audioId);
+      if (!audioEl) return;
+
+      if (currentlyPlayingAudio && currentlyPlayingAudio !== audioEl) {
+        currentlyPlayingAudio.pause();
+        currentlyPlayingAudio.currentTime = 0;
+        if (currentlyPlayingBtn) {
+          currentlyPlayingBtn.querySelector('.play-icon').classList.remove('hidden');
+          currentlyPlayingBtn.querySelector('.pause-icon').classList.add('hidden');
+        }
+      }
+
+      if (audioEl.paused) {
+        audioEl.play();
+        btn.querySelector('.play-icon').classList.add('hidden');
+        btn.querySelector('.pause-icon').classList.remove('hidden');
+        currentlyPlayingAudio = audioEl;
+        currentlyPlayingBtn = btn;
+      } else {
+        audioEl.pause();
+        btn.querySelector('.play-icon').classList.remove('hidden');
+        btn.querySelector('.pause-icon').classList.add('hidden');
+        currentlyPlayingAudio = null;
+        currentlyPlayingBtn = null;
+      }
+    }
+
+    function audioEnded(audioEl) {
+      if (currentlyPlayingBtn) {
+        currentlyPlayingBtn.querySelector('.play-icon').classList.remove('hidden');
+        currentlyPlayingBtn.querySelector('.pause-icon').classList.add('hidden');
+      }
+      currentlyPlayingAudio = null;
+      currentlyPlayingBtn = null;
+    }
+
+    // Storyboard Presentation / Preview Modal Player
+    const playlist = [
+      {
+        title: "Scene 1: Hook (0:00 - 0:08)",
+        image: "media/scene1_hook.jpg",
+        audio: "media/scene1_audio.mp3",
+        caption: '"Aksar hum yeh sochtay hain ke hamari expensive devices achanak slow kyun ho jati hain ya bar bar kharab kyun hoti hain? Asli waja pata hai kya hai? Woh local aur substandard accessories jo aap apni devices ke sath use kar rahe hain!"',
+        english: '"We often wonder why our expensive devices suddenly slow down or keep breaking. Do you know the real reason? It\'s the local, substandard accessories you\'re using with your devices!"',
+        progress: "20%"
+      },
+      {
+        title: "Scene 2: Solution & Intro (0:08 - 0:17)",
+        image: "media/scene2_solution.jpg",
+        audio: "media/scene2_audio.mp3",
+        caption: '"Lekin ab fikar ki koi zaroorat nahi! Aapka apna Tech Doctor yaani i Dolphin Online le kar aya hai aapki tech problems ka mukamal hal."',
+        english: '"But now there\'s no need to worry! Your very own Tech Doctor—i Dolphin Online—brings you the complete solution to your tech problems."',
+        progress: "40%"
+      },
+      {
+        title: "Scene 3: Core Value Proposition (0:17 - 0:30)",
+        image: "media/scene3_products.jpg",
+        audio: "media/scene3_audio.mp3",
+        caption: '"Hamare paas sirf aur sirf high-quality accessories milti hain jo na sirf aapki devices ki life barhati hain, balkay unhein deti hain maximum performance aur safety. Fast chargers, smart cables, aur har tarah ke premium gadgets—sab kuch ab aik hi jaga par!"',
+        english: '"We offer only high-quality accessories that not only extend your device\'s life but also give them maximum performance and safety. Fast chargers, smart cables, and all kinds of premium gadgets—everything in one place!"',
+        progress: "65%"
+      },
+      {
+        title: "Scene 4: Call to Action (0:30 - 0:40)",
+        image: "media/scene4_cta.jpg",
+        audio: "media/scene4_audio.mp3",
+        caption: '"Toh phir der kis baat ki? Aaj hi apni tech life ko upgrade karein. Quality se samjhota bilkul nahi! Order karein sirf i Dolphin Online se."',
+        english: '"So what are you waiting for? Upgrade your tech life today. Zero compromise on quality! Order now only from i Dolphin Online."',
+        progress: "90%"
+      },
+      {
+        title: "Outro: Logo & Tagline (0:40 - 0:45)",
+        image: "media/outro_logo.jpg",
+        audio: "media/outro_audio.mp3",
+        caption: '"i Dolphin Online. Aapka apna Tech Doctor. Upgrade your tech life today!"',
+        english: '"i Dolphin Online. Your own Tech Doctor. Upgrade your tech life today!"',
+        progress: "100%"
+      }
+    ];
+
+    let currentPlaylistIndex = 0;
+    let modalAudio = new Audio();
+    let isPlaying = false;
+
+    function openPlayerModal() {
+      document.getElementById('player-modal').classList.remove('hidden');
+      document.getElementById('player-modal').classList.add('flex');
+      currentPlaylistIndex = 0;
+      loadScene(currentPlaylistIndex, true);
+    }
+
+    function closePlayerModal() {
+      modalAudio.pause();
+      isPlaying = false;
+      document.getElementById('player-modal').classList.add('hidden');
+      document.getElementById('player-modal').classList.remove('flex');
+    }
+
+    function loadScene(index, autoPlay = true) {
+      if (index < 0 || index >= playlist.length) return;
+      const scene = playlist[index];
+      document.getElementById('player-scene-title').innerText = scene.title;
+      document.getElementById('player-image').src = scene.image;
+      document.getElementById('player-caption').innerText = scene.caption;
+      document.getElementById('player-english').innerText = scene.english;
+      document.getElementById('player-scene-number').innerText = (index + 1);
+      document.getElementById('player-progress-bar').style.width = scene.progress;
+
+      modalAudio.pause();
+      modalAudio.src = scene.audio;
+      if (autoPlay) {
+        modalAudio.play();
+        isPlaying = true;
+        updateModalButtons(true);
+      } else {
+        isPlaying = false;
+        updateModalButtons(false);
+      }
+    }
+
+    modalAudio.onended = () => {
+      if (currentPlaylistIndex < playlist.length - 1) {
+        currentPlaylistIndex++;
+        loadScene(currentPlaylistIndex, true);
+      } else {
+        isPlaying = false;
+        updateModalButtons(false);
+      }
+    };
+
+    function togglePlayer() {
+      if (modalAudio.paused) {
+        modalAudio.play();
+        isPlaying = true;
+        updateModalButtons(true);
+      } else {
+        modalAudio.pause();
+        isPlaying = false;
+        updateModalButtons(false);
+      }
+    }
+
+    function prevScene() {
+      if (currentPlaylistIndex > 0) {
+        currentPlaylistIndex--;
+        loadScene(currentPlaylistIndex, isPlaying);
+      }
+    }
+
+    function nextScene() {
+      if (currentPlaylistIndex < playlist.length - 1) {
+        currentPlaylistIndex++;
+        loadScene(currentPlaylistIndex, isPlaying);
+      }
+    }
+
+    function updateModalButtons(playing) {
+      if (playing) {
+        document.getElementById('modal-play-icon').classList.add('hidden');
+        document.getElementById('modal-pause-icon').classList.remove('hidden');
+        document.getElementById('modal-play-text').innerText = "Pause";
+      } else {
+        document.getElementById('modal-play-icon').classList.remove('hidden');
+        document.getElementById('modal-pause-icon').classList.add('hidden');
+        document.getElementById('modal-play-text').innerText = "Play";
+      }
+    }
+  </script>
+</body>
+</html>
